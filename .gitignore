@@ -1,0 +1,6 @@
+*.mat
+*.asv
+*.fig
+*.mex*
+octave-workspace
+.DS_Store
